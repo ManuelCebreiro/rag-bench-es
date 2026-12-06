@@ -1,0 +1,59 @@
+{
+  "closed_book": {
+    "metodo": "closed_book",
+    "descripcion": "Sin documentos: el modelo responde con lo que ya sabe. Mide cuánto aporta realmente el RAG.",
+    "n": 5,
+    "acierto": 0.2,
+    "acierto_por_tipo": {
+      "simple": 0.2
+    },
+    "recall@k": null,
+    "mrr": null,
+    "f1": 0.1058,
+    "fidelidad": null,
+    "alucinacion": null,
+    "abst_indebida": 0.6,
+    "llamadas_llm": 1,
+    "tokens": 107.8,
+    "segundos": 17.506,
+    "modelo": "qwen2.5:7b"
+  },
+  "bm25": {
+    "metodo": "bm25",
+    "descripcion": "Búsqueda clásica por palabras (BM25 con stemming en español). Rápida y sin GPU.",
+    "n": 5,
+    "acierto": 0.8,
+    "acierto_por_tipo": {
+      "simple": 0.8
+    },
+    "recall@k": 1.0,
+    "mrr": 0.8667,
+    "f1": 0.3061,
+    "fidelidad": 0.75,
+    "alucinacion": null,
+    "abst_indebida": 0.2,
+    "llamadas_llm": 1,
+    "tokens": 1864.4,
+    "segundos": 15.98,
+    "modelo": "qwen2.5:7b"
+  },
+  "hybrid_rerank": {
+    "metodo": "hybrid_rerank",
+    "descripcion": "Híbrida para sacar 30 candidatos y un cross-encoder que los reordena y se queda con los mejores.",
+    "n": 5,
+    "acierto": 1.0,
+    "acierto_por_tipo": {
+      "simple": 1.0
+    },
+    "recall@k": 1.0,
+    "mrr": 1.0,
+    "f1": 0.4224,
+    "fidelidad": 1.0,
+    "alucinacion": null,
+    "abst_indebida": 0.0,
+    "llamadas_llm": 1,
+    "tokens": 1765.2,
+    "segundos": 35.81,
+    "modelo": "qwen2.5:7b"
+  }
+}

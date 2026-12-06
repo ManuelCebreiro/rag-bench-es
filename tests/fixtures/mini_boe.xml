@@ -1,0 +1,45 @@
+<?xml version="1.0" encoding="utf-8"?>
+<response>
+ <status><code>200</code><text>ok</text></status>
+ <data><texto>
+  <bloque id="ni" tipo="nota_inicial" titulo="Nota inicial">
+   <version id_norma="BOE-A-2015-11430" fecha_publicacion="20151024"><p class="textoCompleto">Nota</p></version>
+  </bloque>
+  <bloque id="a6" tipo="precepto" titulo="Artículo 6">
+   <version id_norma="BOE-A-2015-11430" fecha_publicacion="20151024">
+    <p class="articulo">Artículo 6. Trabajo de los menores.</p>
+    <p class="parrafo">1. Se prohíbe la admisión al trabajo a los menores de dieciséis años.</p>
+    <p class="parrafo">2. Los trabajadores menores de dieciocho años no podrán realizar trabajos nocturnos.</p>
+    <p class="parrafo">3. Se prohíbe realizar horas extraordinarias a los menores de dieciocho años.</p>
+   </version>
+  </bloque>
+  <bloque id="a38" tipo="precepto" titulo="Artículo 38">
+   <version id_norma="BOE-A-2015-11430" fecha_publicacion="20151024">
+    <p class="articulo">Artículo 38. Vacaciones anuales.</p>
+    <p class="parrafo">1. El periodo de vacaciones era de veinte días.</p>
+   </version>
+   <version id_norma="BOE-A-2099-1" fecha_publicacion="20991231">
+    <p class="articulo">Artículo 38. Vacaciones anuales.</p>
+    <p class="parrafo">1. El periodo de vacaciones anuales retribuidas, no sustituible por compensación económica, será el pactado en convenio colectivo o contrato individual. En ningún caso la duración será inferior a treinta días naturales.</p>
+    <blockquote><p class="nota_pie">Se modifica por la Ley X.</p></blockquote>
+   </version>
+  </bloque>
+  <bloque id="a56" tipo="precepto" titulo="Artículo 56">
+   <version id_norma="BOE-A-2015-11430" fecha_publicacion="20151024">
+    <p class="articulo">Artículo 56. Despido improcedente.</p>
+    <p class="parrafo">1. Cuando el despido sea declarado improcedente, el empresario, en el plazo de cinco días desde la notificación de la sentencia, podrá optar entre la readmisión del trabajador o el abono de una indemnización equivalente a treinta y tres días de salario por año de servicio, hasta un máximo de veinticuatro mensualidades. Véase el plazo del artículo 59 y el artículo 5 de la Ley 36/2011.</p>
+   </version>
+  </bloque>
+  <bloque id="a59" tipo="precepto" titulo="Artículo 59">
+   <version id_norma="BOE-A-2015-11430" fecha_publicacion="20151024">
+    <p class="articulo">Artículo 59. Prescripción y caducidad.</p>
+    <p class="parrafo">3. El ejercicio de la acción contra el despido caducará a los veinte días hábiles siguientes a aquel en que se hubiera producido.</p>
+   </version>
+  </bloque>
+  <bloque id="da1" tipo="parte_final" titulo="Disposición adicional primera">
+   <version id_norma="BOE-A-2015-11430" fecha_publicacion="20151024">
+    <p class="parrafo">Disposición adicional primera. Texto de prueba sobre los artículos 38, 56 y 59.</p>
+   </version>
+  </bloque>
+ </texto></data>
+</response>
